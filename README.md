@@ -1,0 +1,2 @@
+# RIKU-HUB
+Script simple
